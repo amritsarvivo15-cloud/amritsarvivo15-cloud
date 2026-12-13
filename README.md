@@ -1,8 +1,18 @@
-# Hi, I’m Nishant Chawla
+# Nishant Chawla · NiXant Technologies
 
-I work in corporate travel onboarding and build software under **NiXantintel**. I’m interested in how people check an AI answer, especially when the question and the source use different scripts.
+I work in corporate travel onboarding. I build tools for teams that need to check a source, organize a workflow or make sense of a search result.
 
-[NiXant Search Intelligence](https://www.nixant.in/) · [Open-source work](https://github.com/amritsarvivo15-cloud/indic-source-check) · [Releases](https://github.com/amritsarvivo15-cloud/indic-source-check/releases)
+## Three areas of work
+
+| Brand | Focus |
+| --- | --- |
+| **[NiXant](https://www.nixant.in/)** | Search, business automation and research tools, including [ClientIntel Pro](https://github.com/nishantchawla99-netizen/clientintel-pro) |
+| **TripScope** | Workflows for independent Indian travel agencies |
+| **PadmaBodh** | Daily spiritual practice and guidance through VedaVani |
+
+## NiXant Labs · Open source
+
+[**indic-source-check**](https://github.com/amritsarvivo15-cloud/indic-source-check) · [Releases](https://github.com/amritsarvivo15-cloud/indic-source-check/releases)
 
 ## Can you trust the citation?
 
@@ -31,4 +41,6 @@ npm run example
 
 ## Help improve Hindi and English citation checks
 
-[Try a two-case integration test and share your results](https://github.com/amritsarvivo15-cloud/indic-source-check/issues/1).\n\nIf your app formats a reference differently, [open an issue](https://github.com/amritsarvivo15-cloud/indic-source-check/issues/new) with a short synthetic example, what you expected and what the checker returned. Please leave out private conversations and credentials.
+[Try a two-case integration test and share your results](https://github.com/amritsarvivo15-cloud/indic-source-check/issues/1).
+
+If your app formats a reference differently, [open an issue](https://github.com/amritsarvivo15-cloud/indic-source-check/issues/new) with a short synthetic example, what you expected and what the checker returned. Please leave out private conversations and credentials.
