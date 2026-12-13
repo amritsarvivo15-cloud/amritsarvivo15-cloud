@@ -31,4 +31,4 @@ npm run example
 
 ## Help improve Hindi and English citation checks
 
-If your app formats a reference differently, [open an issue](https://github.com/amritsarvivo15-cloud/indic-source-check/issues/new) with a short synthetic example, what you expected and what the checker returned. Please leave out private conversations and credentials.
+[Try a two-case integration test and share your results](https://github.com/amritsarvivo15-cloud/indic-source-check/issues/1).\n\nIf your app formats a reference differently, [open an issue](https://github.com/amritsarvivo15-cloud/indic-source-check/issues/new) with a short synthetic example, what you expected and what the checker returned. Please leave out private conversations and credentials.
